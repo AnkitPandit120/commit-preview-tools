@@ -13,7 +13,8 @@ Open two committed versions of a web app on separate ports and connect what you 
 From the root of a trusted npm project on macOS or Linux with Node 22 or newer:
 
 ```sh
-npx --yes commit-preview-pair@0.1.0 HEAD~1 HEAD --diff-file ./preview.patch
+npm install --no-save https://github.com/AnkitPandit120/commit-preview-tools/releases/download/v0.1.0/commit-preview-pair-0.1.0.tgz
+npx commit-preview-pair HEAD~1 HEAD --diff-file ./preview.patch
 ```
 
 Open the two printed URLs in your browser. Both sides are committed snapshots, so local working-tree changes remain separate. Keep this terminal open to keep the previews running. Ctrl+C stops the servers and removes their disposable checkouts.
@@ -33,6 +34,14 @@ npx skills add AnkitPandit120/commit-preview-tools --skill compare-live-commits
 ```
 
 Example request: “Compare HEAD~1 with HEAD live, open the same settings page on both, and show me the code behind the UI change.”
+
+## See the result
+
+The demo runs two committed versions of the same reservations UI. Its Git patch traces the heading change to `index.html` and the different seat count after clicking the button to `client.js`.
+
+| Before | After |
+| --- | --- |
+| ![Earlier workshop waitlist after clicking View seats](docs/demo/before.png) | ![Later workshop reservations after clicking View seats](docs/demo/after.png) |
 
 ## Develop
 
