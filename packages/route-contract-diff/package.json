@@ -1,0 +1,32 @@
+{
+  "name": "route-contract-diff",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "route-contract-diff": "./cli.js"
+  },
+  "files": [
+    "cli.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnkitPandit120/commit-preview-tools.git",
+    "directory": "packages/route-contract-diff"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "description": "Compare status, redirects, titles, and headings across explicit routes on two local app versions.",
+  "dependencies": {
+    "parse5": "8.1.1"
+  }
+}

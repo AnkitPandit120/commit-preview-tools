@@ -1,0 +1,6 @@
+{
+  "name": "commit-preview-tools",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": { "test": "npm test --workspaces" }
+}

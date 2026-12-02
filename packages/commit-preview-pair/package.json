@@ -1,0 +1,29 @@
+{
+  "name": "commit-preview-pair",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "commit-preview-pair": "./cli.js"
+  },
+  "files": [
+    "cli.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnkitPandit120/commit-preview-tools.git",
+    "directory": "packages/commit-preview-pair"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "description": "Run two Git commits on separate local ports and review the exact source diff."
+}
